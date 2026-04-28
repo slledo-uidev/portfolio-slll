@@ -11,9 +11,9 @@
 
 /// Padding de sección
 @mixin section-padding {
-  padding: $spacing-section-y $spacing-section-x;
+  padding: $spacing-section-x;
   @media (min-width: $bp-md) {
-    padding: $spacing-section-y $spacing-section-x-lg;
+    padding: $spacing-section-x-lg;
   }
 }
 
