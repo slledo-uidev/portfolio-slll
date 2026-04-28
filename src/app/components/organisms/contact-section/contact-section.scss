@@ -1,0 +1,111 @@
+@use '../../../../scss/variables' as *;
+@use '../../../../scss/mixins' as *;
+
+.contact-section {
+  position: relative;
+  min-height: 100vh;
+  background-color: $color-bg;
+  display: flex;
+  align-items: center;
+  z-index: $z-content;
+  @include section-padding;
+
+  &__container {
+    @include max-container(1800px);
+    width: 100%;
+  }
+
+  &__card {
+    border: $border-width solid $color-accent;
+    padding: 3rem;
+
+    @media (min-width: $bp-md) {
+      padding: 6rem;
+    }
+  }
+
+  &__title {
+    font-family: $font-display;
+    font-size: 10vw;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+    margin: 0 0 3rem;
+    color: $color-primary;
+
+    @media (min-width: $bp-md) {
+      font-size: 12vw;
+    }
+  }
+
+  &__title-accent {
+    color: $color-accent;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    margin-top: 4rem;
+
+    @media (min-width: $bp-md) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  &__column {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  &__social {
+    border-left: $border-width solid $color-cyan;
+    padding-left: 2rem;
+  }
+
+  &__social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
+  &__social-link {
+    font-family: $font-display;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: $color-primary;
+    display: block;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+
+  &__footer {
+    margin-top: 6rem;
+    padding-top: 3rem;
+    border-top: $border-width solid $color-cyan;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: flex-start;
+
+    @media (min-width: $bp-md) {
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+    }
+  }
+
+  &__copyright {
+    font-family: $font-mono;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    margin: 0;
+    color: $color-primary;
+  }
+}

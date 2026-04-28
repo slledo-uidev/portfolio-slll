@@ -1,0 +1,36 @@
+@use '../../../../scss/variables' as *;
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: $font-display;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: $border-width solid $color-primary;
+  padding: 0.75rem 2rem;
+  background-color: $color-primary;
+  color: $color-bg;
+  transition: background-color $transition-base, color $transition-base;
+  border-radius: $border-radius;
+
+  &:hover:not(:disabled) {
+    background-color: $color-accent;
+    border-color: $color-accent;
+  }
+
+  &--outline {
+    background-color: transparent;
+    color: $color-primary;
+
+    &:hover:not(:disabled) {
+      background-color: $color-primary;
+      color: $color-bg;
+    }
+  }
+
+  &:disabled {
+    opacity: 0.45;
+  }
+}

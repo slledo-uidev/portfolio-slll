@@ -1,0 +1,21 @@
+@use '../../../../scss/variables' as *;
+
+.contact-info-item {
+  border-left: $border-width solid $color-cyan;
+  padding-left: 2rem;
+
+  &__link {
+    display: block;
+    font-family: $font-display;
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    text-transform: uppercase;
+    text-decoration: none;
+    color: $color-primary;
+    margin-top: 0.5rem;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-accent;
+    }
+  }
+}

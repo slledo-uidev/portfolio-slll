@@ -1,0 +1,28 @@
+<!-- Botón hamburguesa -->
+<button
+  class="floating-nav__toggle magnetic"
+  [ngClass]="{ 'floating-nav__toggle--open': isOpen }"
+  (click)="toggle()"
+  [attr.aria-label]="isOpen ? 'Cerrar menú' : 'Abrir menú'"
+>
+  <span class="floating-nav__toggle-icon">
+    @if (isOpen) { ✕ } @else { ☰ }
+  </span>
+</button>
+
+<!-- Panel fullscreen -->
+<nav
+  class="floating-nav__panel"
+  [ngClass]="{ 'floating-nav__panel--open': isOpen }"
+  [attr.aria-hidden]="!isOpen"
+>
+  <div class="floating-nav__links">
+    <app-nav-link href="#work"    label="WORK"    (clicked)="close()" />
+    <app-nav-link href="#about"   label="ABOUT"   (clicked)="close()" />
+    <app-nav-link href="#contact" label="CONTACT" (clicked)="close()" />
+  </div>
+
+  <div class="floating-nav__footer">
+    <p class="floating-nav__footer-text">Portfolio 2026</p>
+  </div>
+</nav>

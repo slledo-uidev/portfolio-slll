@@ -1,0 +1,44 @@
+@use '../../../../scss/variables' as *;
+
+.expertise-card {
+  border: $border-width solid $color-bg;
+  padding: 3rem;
+  transition:
+    background-color $transition-base,
+    border-color $transition-base,
+    color $transition-base;
+
+  &:hover {
+    background-color: $color-cyan;
+    border-color: $color-cyan;
+    color: $color-primary;
+
+    .expertise-card__title,
+    .expertise-card__description {
+      color: $color-primary;
+    }
+
+    ::ng-deep .section-label {
+      color: $color-primary;
+    }
+  }
+
+  &__title {
+    font-family: $font-display;
+    font-size: 2.25rem;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    color: $color-bg;
+    margin: 1.5rem 0;
+    line-height: 1;
+    transition: color $transition-base;
+  }
+
+  &__description {
+    font-family: $font-mono;
+    text-transform: uppercase;
+    color: $color-bg;
+    margin: 0;
+    transition: color $transition-base;
+  }
+}

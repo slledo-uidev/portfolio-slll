@@ -1,0 +1,16 @@
+@use '../../../../scss/variables' as *;
+
+.color-accent-block {
+  display: flex;
+  gap: 2rem;
+
+  &__item {
+    display: block;
+    width: 64px;
+    height: 64px;
+
+    &--black  { background-color: $color-primary; }
+    &--accent { background-color: $color-accent; }
+    &--cyan   { background-color: $color-cyan; }
+  }
+}

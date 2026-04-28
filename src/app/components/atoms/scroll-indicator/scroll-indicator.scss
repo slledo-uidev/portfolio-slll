@@ -1,0 +1,24 @@
+@use '../../../../scss/variables' as *;
+
+.scroll-indicator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+
+  &__line {
+    width: 1px;
+    height: 96px;
+    background-color: $color-primary;
+  }
+
+  &__text {
+    font-family: $font-mono;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    transform: rotate(90deg);
+    transform-origin: center;
+    margin: 0;
+  }
+}

@@ -1,0 +1,26 @@
+<section class="hero-section">
+  <!-- Contenido central con parallax -->
+  <div class="hero-section__content" [style.transform]="parallaxTransform">
+    <h1 class="hero-section__title">
+      CREATIVE
+      <br />
+      <span class="hero-section__title-accent">STUDIO</span>
+    </h1>
+    <p class="hero-section__subtitle">
+      EXPERIMENTAL DESIGN × URBAN AESTHETICS
+    </p>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero-section__scroll-indicator">
+    <app-scroll-indicator />
+  </div>
+
+  <!-- Ornamentos esquinas -->
+  <div class="hero-section__ornament hero-section__ornament--tl">
+    <app-decorative-square variant="solid-accent" size="sm" />
+  </div>
+  <div class="hero-section__ornament hero-section__ornament--br">
+    <app-decorative-square variant="outline-cyan" size="md" />
+  </div>
+</section>

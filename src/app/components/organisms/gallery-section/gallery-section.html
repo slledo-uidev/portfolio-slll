@@ -1,0 +1,24 @@
+<section id="work" class="gallery-section">
+  <div class="gallery-section__container">
+
+    <!-- Cabecera con borde inferior -->
+    <div class="gallery-section__header">
+      <h2 class="gallery-section__title">
+        SELECTED
+        <br />
+        <span class="gallery-section__title-accent">WORKS</span>
+      </h2>
+    </div>
+
+    <!-- Grid de cards -->
+    <div class="gallery-section__grid">
+      @for (item of galleryItems; track item.id; let i = $index) {
+        <app-gallery-card
+          [item]="item"
+          [style.animation-delay]="(i * 0.1) + 's'"
+        />
+      }
+    </div>
+
+  </div>
+</section>

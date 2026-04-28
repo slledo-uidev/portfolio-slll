@@ -1,0 +1,20 @@
+@use '../../../../scss/variables' as *;
+
+.decorative-square {
+  display: block;
+  flex-shrink: 0;
+
+  // Sizes
+  &--sm  { width: 64px;  height: 64px; }
+  &--md  { width: 96px;  height: 96px; }
+  &--lg  { width: 128px; height: 128px; }
+
+  // Variants
+  &--solid-accent { background-color: $color-accent; }
+  &--solid-cyan   { background-color: $color-cyan; }
+  &--solid-black  { background-color: $color-primary; }
+  &--outline-cyan {
+    background-color: transparent;
+    border: $border-width solid $color-cyan;
+  }
+}

@@ -1,0 +1,24 @@
+<header class="header">
+  <div class="header__container">
+    <a routerLink="/" class="header__logo">
+      <span class="header__logo-text">BaseApp</span>
+    </a>
+
+    <nav class="header__nav" aria-label="Navegación principal">
+      <ul class="header__nav-list">
+        @for (link of navLinks; track link.path) {
+          <li>
+            <a
+              [routerLink]="link.path"
+              routerLinkActive="header__nav-link--active"
+              [routerLinkActiveOptions]="{ exact: true }"
+              class="header__nav-link"
+            >
+              {{ link.label }}
+            </a>
+          </li>
+        }
+      </ul>
+    </nav>
+  </div>
+</header>

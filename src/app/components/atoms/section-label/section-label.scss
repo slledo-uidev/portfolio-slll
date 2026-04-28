@@ -1,0 +1,13 @@
+@use '../../../../scss/variables' as *;
+
+.section-label {
+  font-family: $font-mono;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  margin: 0;
+
+  &--default { color: $color-primary; }
+  &--cyan    { color: $color-cyan; }
+  &--white   { color: $color-bg; }
+}

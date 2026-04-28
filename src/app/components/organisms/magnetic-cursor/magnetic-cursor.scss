@@ -1,0 +1,37 @@
+@use '../../../../scss/variables' as *;
+
+.magnetic-cursor {
+  &__dot {
+    pointer-events: none;
+    position: fixed;
+    top: -16px;
+    left: -16px;
+    z-index: $z-cursor-dot;
+    mix-blend-mode: difference;
+    background-color: $color-accent;
+    width: 32px;
+    height: 32px;
+    will-change: transform;
+    transition: width $transition-fast, height $transition-fast;
+
+    &--expanded {
+      width: 64px;
+      height: 64px;
+      top: -32px;
+      left: -32px;
+    }
+  }
+
+  &__ring {
+    pointer-events: none;
+    position: fixed;
+    top: -24px;
+    left: -24px;
+    z-index: $z-cursor-ring;
+    width: 48px;
+    height: 48px;
+    border: 2px solid $color-accent;
+    will-change: transform;
+    transition: transform 80ms linear;
+  }
+}

@@ -1,0 +1,77 @@
+@use '../../../../scss/variables' as *;
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  background-color: $color-bg;
+  border-bottom: $border-width solid $color-accent;
+  overflow: hidden;
+  z-index: $z-content;
+
+  &__content {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+  }
+
+  &__title {
+    font-family: $font-display;
+    font-size: 12vw;
+    line-height: 0.85;
+    letter-spacing: -0.05em;
+    text-transform: uppercase;
+    margin: 0 0 2rem;
+    color: $color-primary;
+
+    @media (min-width: $bp-md) {
+      font-size: 15vw;
+    }
+  }
+
+  &__title-accent {
+    color: $color-accent;
+  }
+
+  &__subtitle {
+    font-family: $font-mono;
+    font-size: 1.125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    margin: 0;
+    color: $color-primary;
+
+    @media (min-width: $bp-md) {
+      font-size: 1.5rem;
+    }
+  }
+
+  &__scroll-indicator {
+    position: absolute;
+    bottom: 3rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  &__ornament {
+    position: absolute;
+
+    &--tl {
+      top: 2rem;
+      left: 2rem;
+    }
+
+    &--br {
+      bottom: 2rem;
+      right: 2rem;
+    }
+  }
+}

@@ -1,0 +1,53 @@
+<section id="contact" class="contact-section">
+  <div class="contact-section__container">
+    <div class="contact-section__card">
+
+      <!-- Título jumbo -->
+      <h2 class="contact-section__title">
+        LET'S
+        <br />
+        <span class="contact-section__title-accent">TALK</span>
+      </h2>
+
+      <!-- Grid de 2 columnas -->
+      <div class="contact-section__grid">
+
+        <!-- Columna izquierda: email y teléfono -->
+        <div class="contact-section__column">
+          <app-contact-info-item
+            labelText="EMAIL"
+            linkText="HELLO@STUDIO.COM"
+            href="mailto:hello@studio.com"
+          />
+          <app-contact-info-item
+            labelText="PHONE"
+            linkText="+1 234 567 890"
+            href="tel:+1234567890"
+          />
+        </div>
+
+        <!-- Columna derecha: redes sociales -->
+        <div class="contact-section__column">
+          <div class="contact-section__social">
+            <app-section-label text="SOCIAL" />
+            <div class="contact-section__social-links">
+              <a href="#" class="contact-section__social-link magnetic">INSTAGRAM →</a>
+              <a href="#" class="contact-section__social-link magnetic">TWITTER →</a>
+              <a href="#" class="contact-section__social-link magnetic">BEHANCE →</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer con copyright y bloques decorativos -->
+      <div class="contact-section__footer">
+        <p class="contact-section__copyright">
+          © 2026 CREATIVE STUDIO. ALL RIGHTS RESERVED.
+        </p>
+        <app-color-accent-block />
+      </div>
+
+    </div>
+  </div>
+</section>

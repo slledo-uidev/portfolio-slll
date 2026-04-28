@@ -1,0 +1,45 @@
+<div
+  class="gallery-card magnetic"
+  [ngClass]="'gallery-card--' + item.size"
+  (mouseenter)="onHover(true)"
+  (mouseleave)="onHover(false)"
+>
+  <!-- Imagen -->
+  <img
+    class="gallery-card__image"
+    [ngClass]="{ 'gallery-card__image--hovered': isHovered }"
+    [src]="item.image"
+    [alt]="item.title"
+  />
+
+  <!-- Overlay de gradiente (hover) -->
+  <div
+    class="gallery-card__overlay"
+    [ngClass]="{ 'gallery-card__overlay--visible': isHovered }"
+  ></div>
+
+  <!-- Overlay de texto (hover) -->
+  <div
+    class="gallery-card__content"
+    [ngClass]="{ 'gallery-card__content--visible': isHovered }"
+  >
+    <div class="gallery-card__meta">
+      <div class="gallery-card__accent-bar"></div>
+      <div class="gallery-card__info">
+        <app-section-label [text]="item.category" color="cyan" />
+        <h3 class="gallery-card__title">{{ item.title }}</h3>
+      </div>
+    </div>
+
+    <div class="gallery-card__footer">
+      <p class="gallery-card__cta">VIEW PROJECT</p>
+      <div class="gallery-card__arrow">→</div>
+    </div>
+  </div>
+
+  <!-- Destellos de esquina (hover) -->
+  @if (isHovered) {
+    <div class="gallery-card__corner gallery-card__corner--tr"></div>
+    <div class="gallery-card__corner gallery-card__corner--bl"></div>
+  }
+</div>

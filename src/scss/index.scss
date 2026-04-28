@@ -1,0 +1,7 @@
+// ─── SCSS Index ───────────────────────────────────────────
+// Importa todos los partiales en el orden correcto.
+// Úsalo en styles.scss con:  @use 'scss/index' as *;
+
+@forward 'variables';
+@forward 'breakpoints';
+@forward 'mixins';

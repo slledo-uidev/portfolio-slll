@@ -1,0 +1,47 @@
+@use 'sass:map';
+
+// ─── Breakpoints ──────────────────────────────────────────
+// xs:  < 576px   (mobile portrait)
+// sm:  ≥ 576px   (mobile landscape)
+// md:  ≥ 768px   (tablet)
+// lg:  ≥ 1024px  (desktop)
+// xl:  ≥ 1280px  (wide desktop)
+// 2xl: ≥ 1536px  (ultra-wide)
+
+$breakpoints: (
+  'sm':  576px,
+  'md':  768px,
+  'lg':  1024px,
+  'xl':  1280px,
+  '2xl': 1536px,
+);
+
+/// Mixin: respond-to
+/// Genera un media query min-width para el breakpoint indicado.
+/// @param {String} $bp - clave del mapa $breakpoints
+/// @example scss
+///   .element {
+///     @include respond-to('md') { font-size: 1.25rem; }
+///   }
+@mixin respond-to($bp) {
+  @if map.has-key($breakpoints, $bp) {
+    @media (min-width: map.get($breakpoints, $bp)) {
+      @content;
+    }
+  } @else {
+    @warn "Breakpoint `#{$bp}` no encontrado en $breakpoints.";
+  }
+}
+
+/// Mixin: respond-below
+/// Genera un media query max-width (mobile-first descendente).
+/// @param {String} $bp - clave del mapa $breakpoints
+@mixin respond-below($bp) {
+  @if map.has-key($breakpoints, $bp) {
+    @media (max-width: calc(#{map.get($breakpoints, $bp)} - 1px)) {
+      @content;
+    }
+  } @else {
+    @warn "Breakpoint `#{$bp}` no encontrado en $breakpoints.";
+  }
+}

@@ -1,0 +1,16 @@
+@use '../../../../scss/variables' as *;
+
+.nav-link {
+  font-family: $font-display;
+  font-size: 8vw;
+  text-transform: uppercase;
+  letter-spacing: -0.05em;
+  text-decoration: none;
+  color: $color-primary;
+  transition: color $transition-base;
+  display: block;
+
+  &:hover {
+    color: $color-accent;
+  }
+}
